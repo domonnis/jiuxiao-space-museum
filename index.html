@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="九霄中国航天探索馆：从运载火箭到空间站，从月球足迹到火星来信，在真实影像与交互三维中探索中国航天。" />
+  <meta name="theme-color" content="#071825" />
+  <title>九霄｜中国航天探索馆</title>
+  <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="./assets/index-Dh8ZBThz.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/main-BPvQwCCn.js">
+  <link rel="modulepreload" crossorigin href="./assets/utils-xI7EnfAH.js">
+  <link rel="modulepreload" crossorigin href="./assets/rocket-DV57hZy-.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-CuXJMhQP.css">
+</head>
+<body data-page="index">
+  <main>
+    <section class="home-launch" id="launch" data-scene aria-label="火箭发射滚动叙事">
+      <div class="launch-sticky">
+        <div class="launch-canvas" id="home-scene" aria-label="长征五号运载火箭三维示意场景"></div>
+        <figure class="launch-poster" data-scene-fallback>
+          <img src="./images/long-march-5-rollout.webp" width="1600" height="896" alt="长征五号运载火箭从总装测试厂房向发射区转运" loading="lazy">
+          <figcaption>长征五号转运实拍</figcaption>
+        </figure>
+        <div class="launch-vignette"></div>
+        <div class="launch-grid"></div>
+        <div class="hero-coordinate" data-scene-only>WENCHANG SPACE LAUNCH SITE<br>19.6144° N / 110.9510° E<br>SIMULATION / 01</div>
+        <div class="hero-copy-anchor">
+          <div class="home-hero-copy" id="home-copy">
+            <p class="eyebrow">JIUXIAO · CHINA SPACE MUSEUM</p>
+            <h1 class="home-title"><span>把目光，</span><span class="title-indent">投向更远的地方。</span></h1>
+            <p class="lead">从运载火箭到空间家园，从月球足迹到火星来信，<br>探索中国航天的征途。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#galleries" data-magnetic>开始探索<svg viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+              <a class="btn btn-ghost" href="./history.html" data-magnetic>浏览航天历程<svg viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-model-label" data-scene-only>CZ-5 / INTERACTIVE MODEL</div>
+        <div class="phase-anchor">
+          <article class="launch-phase" data-phase="1">
+            <span class="phase-num">01 / IGNITION</span><h2>烈焰，<br>唤醒大地。</h2>
+            <p>十台发动机同时工作，液氧煤油与低温推进剂转化为向前的力量。离开发射塔架之前，所有系统必须作为同一个整体精密协作。</p>
+            <div class="phase-data"><div><strong>1,060</strong><small>起飞推力约 · 吨力</small></div><div><strong>10</strong><small>发动机协同</small></div></div>
+          </article>
+        </div>
+        <div class="phase-anchor">
+          <article class="launch-phase" data-phase="2">
+            <span class="phase-num">02 / ASCENT</span><h2>穿越，<br>大气的边界。</h2>
+            <p>助推器与芯一级接续工作，火箭不断加速。随着高度上升，天空变暗，气动环境改变，整流罩将在合适的时候分离。</p>
+            <div class="phase-data"><div><strong>57.0<span class="mono"> m</span></strong><small>长征五号全长约</small></div><div><strong>5.0<span class="mono"> m</span></strong><small>芯级直径</small></div></div>
+          </article>
+        </div>
+        <div class="phase-anchor">
+          <article class="launch-phase" data-phase="3">
+            <span class="phase-num">03 / BEYOND</span><h2>下一站，<br>不止近地。</h2>
+            <p>当视野离开地面，火箭不再只是运输工具，而是通往月球、火星与更深空间的第一段航程。</p>
+            <a class="text-link" href="./rockets.html">进入运载火箭展厅<svg viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+          </article>
+        </div>
+        <div class="launch-scroll"><span>SCROLL TO LAUNCH</span><span class="scroll-line"><i></i></span><span>滚动点火</span></div>
+        <div class="launch-counter"><strong id="launch-percent">000</strong><span>% / FLIGHT</span></div>
+        <div class="launch-chapters" aria-label="发射阶段快速跳转">
+          <button class="active" data-launch-step="0" aria-pressed="true">待命</button><button data-launch-step="1" aria-pressed="false">点火</button><button data-launch-step="2" aria-pressed="false">升空</button><button data-launch-step="3" aria-pressed="false">入轨</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section home-manifesto">
+      <div class="container manifesto-grid reveal">
+        <p class="eyebrow">00 / 展馆序言</p>
+        <div>
+          <p class="big-copy">每一次向未知出发，<br>都让<span class="red">「远方」</span>有了新的定义。</p>
+          <div class="manifesto-foot"><p>九霄是一座可以亲手探索的数字航天馆。我们以真实任务为线索，把复杂的工程系统转化为可读、可看、可操作的展览。</p><p>从 1970 年中国第一颗人造地球卫星升空，到 2024 年人类首次月背采样返回，知识在这里不止被陈列，也被重新连接。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-paper" id="galleries" style="padding-top:0">
+      <div class="container">
+        <div class="section-head reveal"><div><p class="eyebrow">01 / FEATURED GALLERIES</p><h2 class="section-title">选择一条航线，<br>开始你的探索。</h2></div><p>五个专题展厅，五种理解航天的尺度：时间、动力、空间、地月与行星。每个展厅均可独立访问。</p></div>
+        <div class="journey-strip reveal">
+          <div class="journey-head">
+            <span class="journey-index">GALLERY 01 / THE JOURNEY</span>
+            <h3>航天征程</h3>
+            <p>以时间为线索，从事业起步到月背采样返回，读懂中国航天走过的每一步。</p>
+            <a class="text-link" href="./history.html">进入历史展厅<svg viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+          </div>
+          <ol class="journey-track">
+            <li><a class="journey-node" href="./history.html?year=1956"><span class="journey-year">1956</span><i></i><span class="journey-name">事业起步</span></a></li>
+            <li><a class="journey-node" href="./history.html?year=1970"><span class="journey-year">1970</span><i></i><span class="journey-name">东方红一号</span></a></li>
+            <li><a class="journey-node" href="./history.html?year=2003"><span class="journey-year">2003</span><i></i><span class="journey-name">神舟五号</span></a></li>
+            <li><a class="journey-node" href="./history.html?year=2007"><span class="journey-year">2007</span><i></i><span class="journey-name">嫦娥一号</span></a></li>
+            <li><a class="journey-node" href="./history.html?year=2021"><span class="journey-year">2021</span><i></i><span class="journey-name">天和核心舱</span></a></li>
+            <li><a class="journey-node" href="./history.html?year=2024"><span class="journey-year">2024</span><i></i><span class="journey-name">嫦娥六号</span></a></li>
+          </ol>
+        </div>
+        <div class="topic-grid">
+          <a class="topic-card reveal" href="./rockets.html"><img src="./images/long-march-5-rollout.webp" alt="长征五号运载火箭垂直转运" loading="lazy"><div class="topic-card-content"><span class="card-index">GALLERY 02 / PROPULSION</span><h3>运载火箭</h3><p>拆解长征五号，理解一枚火箭如何成为一个精密系统。</p><span class="card-arrow"><svg viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5"/></svg></span></div></a>
+          <a class="topic-card reveal reveal-delay" href="./station.html"><img src="./images/station-earth.webp" alt="中国空间站与地球" loading="lazy"><div class="topic-card-content"><span class="card-index">GALLERY 03 / ORBITAL HOME</span><h3>天宫探索</h3><p>在天和、问天与梦天之间，找到太空生活的坐标。</p><span class="card-arrow"><svg viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5"/></svg></span></div></a>
+          <a class="topic-card reveal" href="./moon.html"><img src="./images/moon6-panorama.webp" alt="嫦娥六号拍摄的月球背面全景" loading="lazy"><div class="topic-card-content"><span class="card-index">GALLERY 04 / LUNAR FOOTPRINT</span><h3>月球足迹</h3><p>跟随嫦娥六号，完成一次从月背采样到地球归航的推演。</p><span class="card-arrow"><svg viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5"/></svg></span></div></a>
+          <a class="topic-card reveal reveal-delay" href="./mars.html"><img src="./images/zhurong-selfie.webp" alt="祝融号火星车与着陆平台合影" loading="lazy"><div class="topic-card-content"><span class="card-index">GALLERY 05 / LETTERS FROM MARS</span><h3>火星来信</h3><p>读祝融号从乌托邦平原发回的图像，寻找火星环境的线索。</p><span class="card-arrow"><svg viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5"/></svg></span></div></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-head reveal"><div><p class="eyebrow">02 / MOMENTS THAT MATTER</p><h2 class="section-title">时间，标记每一次突破。</h2></div><a class="text-link" href="./history.html">进入完整征程<svg viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a></div>
+        <div class="history-strip">
+          <figure class="reveal" style="margin:0"><div class="image-frame history-feature-image"><span class="media-label">纪实影像</span><img src="./images/yang-liwei.webp" alt="神舟五号任务后杨利伟出舱" loading="lazy"></div><figcaption class="image-caption"><span>2003 年 10 月 16 日，杨利伟完成任务后出舱。</span><span>IMAGE / CMSE</span></figcaption></figure>
+          <div class="history-events reveal reveal-delay">
+            <a class="history-event" href="./history.html?year=1970"><span class="year">1970</span><div><h3>东方红一号</h3><p>中国第一颗人造地球卫星发射成功</p></div><span>01</span></a>
+            <a class="history-event" href="./history.html?year=2003"><span class="year">2003</span><div><h3>神舟五号</h3><p>中国首次载人航天飞行</p></div><span>02</span></a>
+            <a class="history-event" href="./history.html?year=2007"><span class="year">2007</span><div><h3>嫦娥一号</h3><p>中国首次月球探测任务</p></div><span>03</span></a>
+            <a class="history-event" href="./history.html?year=2021"><span class="year">2021</span><div><h3>天和核心舱</h3><p>中国空间站建造大幕开启</p></div><span>04</span></a>
+            <a class="history-event" href="./history.html?year=2024"><span class="year">2024</span><div><h3>嫦娥六号</h3><p>人类首次月球背面采样返回</p></div><span>05</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark">
+      <div class="container home-image-feature">
+        <figure class="reveal" style="margin:0"><div class="image-frame"><span class="media-label">官方任务影像 · 2024</span><img src="./images/moon6-landing.webp" alt="嫦娥六号着陆器降落相机拍摄月背" loading="lazy"></div><figcaption class="image-caption"><span>嫦娥六号降落相机影像：月球背面分布着大量亮色环形坑。</span><span>SOURCE / CNSA</span></figcaption></figure>
+        <div class="reveal reveal-delay"><p class="eyebrow">03 / IMAGE OF THE MISSION</p><blockquote>“一张照片，<br>也是一段跨越<br>三十八万千米的航程。”</blockquote><p class="body-copy">从降落相机到全景相机，影像不仅记录任务，也成为科学家认识月背地质的直接证据。</p><a class="text-link" href="./moon.html">阅读月背采样故事<svg viewBox="0 0 20 20"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="火星来信：探索天问一号与祝融号，交互观察火星地形和巡视器，阅读乌托邦平原真实影像与科学发现。" /><meta name="theme-color" content="#241413" /><title>火星来信｜九霄</title><link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />  <script type="module" crossorigin src="./assets/mars-CLwgKzq9.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/main-BPvQwCCn.js">
+  <link rel="modulepreload" crossorigin href="./assets/utils-xI7EnfAH.js">
+  <link rel="modulepreload" crossorigin href="./assets/exhibit-z7bXvEvW.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-CuXJMhQP.css">
+</head>
+<body data-page="mars" class="mars-page">
+  <main>
+    <section class="subhero mars-hero"><div class="subhero-bg"><img src="./images/zhurong-selfie.webp" alt="祝融号火星车与着陆平台在火星表面的合影"></div><div class="subhero-content"><div class="breadcrumb"><span>九霄</span><i></i><span>05 / 火星来信</span></div><div class="subhero-title-row"><h1><small>LETTERS FROM MARS / TIANWEN-1</small>火星<br>来信</h1><div class="subhero-intro"><span class="subhero-code">ANOTHER WORLD, WITHIN REACH</span><p>橙色地表、半掩埋的石块与远处环形坑。祝融号从乌托邦平原发回的不只是照片，更是理解火星环境的一手证据。</p></div></div><div class="hero-stats"><div class="hero-stat"><strong>2020.07.23</strong><span>天问一号发射</span></div><div class="hero-stat"><strong>2021.05.15</strong><span>成功着陆火星</span></div><div class="hero-stat"><strong>240<small>kg</small></strong><span>祝融号火星车质量约</span></div></div></div></section>
+
+    <section class="section section-paper"><div class="container article-grid reveal"><aside class="article-aside"><p class="section-index">01 / ONE MISSION, THREE GOALS</p><h2>一次任务，<br>完成绕、着、巡。</h2><p>环绕器、着陆巡视器与火星车协同工作。</p></aside><article class="article-content"><p>天问一号是中国首次自主火星探测任务。2020 年 7 月 23 日由长征五号遥四火箭发射，经过地火转移、火星捕获与停泊等阶段，着陆巡视器于 2021 年 5 月 15 日成功着陆火星乌托邦平原南部。</p><p>任务通过一次发射实现火星环绕、着陆和巡视探测三项目标。环绕器从轨道开展全球遥感，并承担地火之间的中继通信；着陆平台完成进入、下降与着陆；祝融号则在火星表面移动，对局部地形、土壤、岩石与环境开展就位探测。</p><div class="fact-row"><div class="fact"><strong>环绕</strong><span>全球遥感与中继通信</span></div><div class="fact"><strong>着陆</strong><span>动力下降与自主避障</span></div><div class="fact"><strong>巡视</strong><span>移动就位科学探测</span></div></div><p>乌托邦平原是一片广阔的古代撞击盆地。相对平坦的地形有利于安全着陆，而地表的石块、沙丘和可能存在的地下冰，为研究火星地质与气候演化提供了对象。</p></article></div></section>
+
+    <section class="exhibit-shell" id="mars-explorer" data-scene><div class="exhibit-head"><div class="exhibit-title"><i class="live-dot"></i>祝融号 · 乌托邦平原地形展台</div><div class="exhibit-tools" data-scene-only><button class="ui-button active" id="rover-view" aria-pressed="true">巡视器近景</button><button class="ui-button" id="terrain-view" aria-pressed="false">地形全景</button><button class="ui-button" id="mars-rotate" aria-pressed="false">自动环绕</button></div></div><div class="exhibit-grid"><div class="viewer-wrap mars-viewer"><div class="viewer-canvas" id="mars-canvas" data-scene-only></div>
+            <figure class="viewer-fallback" data-scene-fallback>
+              <img src="./images/mars-landscape.webp" width="1013" height="444" alt="祝融号回望乌托邦平原上的着陆平台与车辙" loading="lazy">
+              <figcaption>图为祝融号拍摄的火星地表。三维展台暂不可用，仍可在下方合影中点击部件标记。</figcaption>
+            </figure>
+            <div class="mars-legend" data-scene-only>UTOPIA PLANITIA<br>TERRAIN / SCHEMATIC<br>ROVER / ZHURONG</div><div class="viewer-help"><span>拖动旋转</span><span>切换观察尺度</span><button class="viewer-mode" id="mars-mode" type="button" aria-pressed="false">点击模型后滚轮缩放</button></div></div><aside class="exhibit-panel"><div class="panel-block"><p class="panel-label">ROVER ID / 巡视器档案</p><h3 class="panel-title">祝融号火星车</h3><p class="panel-copy">六轮独立驱动，主动悬架，依靠太阳能供电。火星车通过地形相机感知环境，利用多种载荷研究表面成分与地下结构。</p></div><div class="panel-block"><div class="panel-specs"><div><strong>6</strong><small>独立驱动车轮</small></div><div><strong>≈240 kg</strong><small>设计质量</small></div><div><strong>90 sols</strong><small>设计工作寿命</small></div><div><strong>1.85 m</strong><small>车体高度量级</small></div></div></div><div class="panel-block"><p class="panel-label">SCIENCE PAYLOAD / 科学载荷</p><ul class="part-list payload-list">
+                  <li class="payload-item"><span>01</span><span>导航与地形相机</span><span>NaTeCam</span></li>
+                  <li class="payload-item"><span>02</span><span>次表层探测雷达</span><span>RoPeR</span></li>
+                  <li class="payload-item"><span>03</span><span>表面成分探测仪</span><span>MarSCoDe</span></li>
+                  <li class="payload-item"><span>04</span><span>气象与磁场测量</span><span>MCS / RoMAG</span></li>
+                </ul></div><div class="panel-block"><p class="panel-copy">一个“火星日”称为 1 sol，比地球的一天长约 39 分 35 秒。巡视任务要同时考虑能源、温度、通信窗口和地形通过性。</p></div></aside></div><p class="exhibit-note" data-scene-only>三维地形与巡视器为科普示意，非实测地形；载荷英文缩写依据公开科学资料。展台采用暖色环境光模拟火星地表观感。</p></section>
+
+    <section class="section section-white"><div class="container"><div class="section-head reveal"><div><p class="eyebrow">02 / A SELFIE FROM MARS</p><h2 class="section-title">点开一张合影，<br>读懂两个航天器。</h2></div><p>祝融号先释放分离相机，再退至着陆平台附近。相机把合影传回火星车，再由环绕器中继传回地球。</p></div><div class="mars-photo-explorer"><figure class="hotspot-figure reveal">
+                <div class="hotspot-photo">
+                  <img src="./images/zhurong-selfie.webp" width="1600" height="660" alt="祝融号火星车与着陆平台合影" loading="lazy">
+                  <button class="photo-hotspot active" style="left:44%;top:21%" data-hotspot="0" aria-label="查看导航与地形相机" aria-pressed="true"></button>
+                  <button class="photo-hotspot" style="left:32%;top:58%" data-hotspot="1" aria-label="查看太阳能翼" aria-pressed="false"></button>
+                  <button class="photo-hotspot" style="left:76%;top:57%" data-hotspot="2" aria-label="查看着陆平台" aria-pressed="false"></button>
+                </div>
+                <figcaption>国家航天局任务实拍。点击照片上的标记查看部件。</figcaption>
+              </figure><article class="hotspot-detail reveal reveal-delay"><p class="section-index" id="hotspot-index">DETAIL / 01</p><h3 id="hotspot-title" aria-live="polite">火星车的“眼睛”</h3><p id="hotspot-copy">桅杆顶部的导航与地形相机用于获取立体图像，帮助地面团队识别地形、规划路径，也为科学目标选择提供图像依据。桅杆让相机获得高于车体的观察视角。</p><div class="hotspot-nav"><button class="active" data-hotspot-nav="0" aria-pressed="true">桅杆相机</button><button data-hotspot-nav="1" aria-pressed="false">太阳能翼</button><button data-hotspot-nav="2" aria-pressed="false">着陆平台</button></div><div class="source-box"><strong>影像来源</strong>2021 年 6 月 11 日国家航天局公布的天问一号着陆火星首批科学影像图之“着巡合影”。本页热点为依据原图添加的知识标注。</div></article></div></div></section>
+
+    <section class="section section-paper"><div class="container"><div class="section-head reveal"><div><p class="eyebrow">03 / SCIENCE IN THE DUST</p><h2 class="section-title">每一道车辙，<br>都通向一个科学问题。</h2></div><p>从“看见”到“测量”，多种载荷把火星地表转化为可以比较与分析的数据。</p></div><div class="science-list reveal"><article class="science-item"><span class="science-no">01 / RADAR</span><h3>地下是否藏着冰？</h3><p>次表层探测雷达向地下发射电磁波并接收回波，用于研究土壤分层和浅表结构，为寻找水冰线索提供依据。</p></article><article class="science-item"><span class="science-no">02 / MINERALS</span><h3>岩石经历了什么？</h3><p>表面成分探测仪结合激光诱导击穿光谱与显微成像，分析元素和矿物特征，帮助判断岩石与土壤的形成及改造过程。</p></article><article class="science-item"><span class="science-no">03 / CLIMATE</span><h3>今天的火星天气如何？</h3><p>气象测量仪记录温度、气压、风等参数，磁场探测仪测量局部磁场。长期数据帮助理解火星表面环境与空间环境相互作用。</p></article></div><figure class="reveal" style="margin:50px 0 0"><div class="image-frame" style="aspect-ratio:16/7"><span class="media-label">任务实拍</span><img src="./images/mars-landscape.webp" alt="祝融号拍摄的着陆平台与火星地表" loading="lazy"></div><figcaption class="image-caption"><span>祝融号回望着陆平台。车辙、坡道与火星地表共同记录了驶离平台后的第一段巡视路径。</span><span>CNSA / 2021</span></figcaption></figure><div class="source-box"><strong>资料来源</strong>国家航天局天问一号首批科学影像图及祝融号火星车公开科学载荷资料。科学发现表述区分“直接观测”与“用于研究的线索”，不把单一影像解释为确定结论。</div></div></section>
+  </main>
+</body></html>

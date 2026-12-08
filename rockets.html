@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="运载火箭专题：旋转与拆解长征系列三维模型，比较长征五号、长征二号F与长征七号的结构和任务。" />
+  <meta name="theme-color" content="#071825" /><title>运载火箭｜九霄</title><link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />
+  <script type="module" crossorigin src="./assets/rockets-sJv9yohV.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/main-BPvQwCCn.js">
+  <link rel="modulepreload" crossorigin href="./assets/utils-xI7EnfAH.js">
+  <link rel="modulepreload" crossorigin href="./assets/exhibit-z7bXvEvW.js">
+  <link rel="modulepreload" crossorigin href="./assets/rocket-DV57hZy-.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-CuXJMhQP.css">
+</head>
+<body data-page="rockets">
+  <main>
+    <section class="subhero">
+      <div class="subhero-bg"><img src="./images/rocket-rollout.webp" alt="长征五号运载火箭垂直转运"></div>
+      <div class="subhero-content">
+        <div class="breadcrumb"><span>九霄</span><i></i><span>02 / 运载火箭</span></div>
+        <div class="subhero-title-row"><h1><small>LONG MARCH / PROPULSION</small>运载<br>火箭</h1><div class="subhero-intro"><span class="subhero-code">POWER TO GO BEYOND</span><p>一枚长征五号的起飞推力约为 1,060 吨力。火箭的每一级、每一台发动机、每一次分离，都在为有效载荷争取更远的空间。</p></div></div>
+        <div class="hero-stats"><div class="hero-stat"><strong>57.0<small>m</small></strong><span>长征五号全长约</span></div><div class="hero-stat"><strong>25<small>t</small></strong><span>近地轨道运载能力级</span></div><div class="hero-stat"><strong>5.0<small>m</small></strong><span>芯级直径</span></div></div>
+      </div>
+    </section>
+
+    <section class="section section-paper">
+      <div class="container article-grid reveal">
+        <aside class="article-aside"><p class="section-index">01 / SYSTEM, NOT JUST POWER</p><h2>一枚火箭，<br>一套飞行系统。</h2><p>以长征五号为观察对象，从结构理解运载。</p></aside>
+        <article class="article-content"><p>火箭并不是一根简单的“喷火管子”。它要把结构、动力、控制、电气与有效载荷整合起来，在极短的工作时间里完成精确的飞行程序。</p><p>长征五号采用两级半构型：四枚助推器与芯一级共同完成起飞和初始上升，芯二级继续把载荷送往目标轨道。大直径芯级为低温推进剂提供贮存空间，整流罩则在穿越大气层时保护内部航天器。</p><div class="fact-row"><div class="fact"><strong>两级半</strong><span>四枚助推器 + 芯一级 + 芯二级</span></div><div class="fact"><strong>液体推进剂</strong><span>液氧煤油 / 液氧液氢推进剂</span></div><div class="fact"><strong>多任务</strong><span>空间站、月球与深空探测</span></div></div><p>“力气大”只是基础。真正的挑战在于：减轻每一克不必要的结构重量，同时保证强度；控制燃烧与振动，同时让制导系统持续修正姿态。下方展台可以按型号和部件查阅资料，也可以打开三维结构解析。</p></article>
+      </div>
+    </section>
+
+    <section class="exhibit-shell" id="rocket-explorer" data-scene>
+      <div class="exhibit-head">
+        <div class="exhibit-title"><i class="live-dot"></i>长征系列 · 交互结构展台</div>
+        <div class="exhibit-tools" data-scene-only>
+          <button class="ui-button active" id="view-assembled" aria-pressed="true">整体观察</button>
+          <button class="ui-button" id="view-exploded" aria-pressed="false">结构解析</button>
+          <button class="ui-button" id="reset-view">重置视角</button>
+        </div>
+      </div>
+      <div class="exhibit-grid">
+        <div class="viewer-wrap" id="rocket-viewer">
+          <div class="viewer-canvas" id="rocket-canvas" data-scene-only></div>
+          <div class="viewer-grid-lines"></div>
+          <div class="viewer-corner tl">MODEL / <span id="model-code">CZ-5</span><br>SCALE / SCHEMATIC</div>
+          <div class="viewer-corner br">X / Y / Z<br>REAL-TIME 3D</div>
+          <div class="viewer-help"><span>拖动旋转</span><span>点击部件聚焦</span><button class="viewer-mode" id="rocket-mode" type="button" aria-pressed="false">点击模型后滚轮缩放</button></div>
+          <div class="viewer-loading" id="rocket-loading"><div class="loader-orbit"></div></div>
+          <figure class="viewer-fallback" data-scene-fallback>
+            <img src="./images/long-march-5-rollout.webp" width="1600" height="896" alt="长征五号遥五运载火箭垂直转运" loading="lazy">
+            <figcaption>图为长征五号遥五。三维模型暂不可用，仍可用列表查看各型号参数和部件说明。</figcaption>
+          </figure>
+        </div>
+        <aside class="exhibit-panel">
+          <div class="panel-block"><p class="panel-label">SELECT MODEL / 型号切换</p><div class="model-switch"><button class="ui-button active" data-model="CZ-5">长征五号</button><button class="ui-button" data-model="CZ-2F">长征二号F</button><button class="ui-button" data-model="CZ-7">长征七号</button></div></div>
+          <div class="panel-block"><p class="panel-label">SELECT COMPONENT / 部件热点</p><div class="part-list"><button class="part-button active" data-part="fairing"><span>01</span><span>整流罩 / 逃逸塔</span><span>↗</span></button><button class="part-button" data-part="core2"><span>02</span><span>芯二级</span><span>↗</span></button><button class="part-button" data-part="core1"><span>03</span><span>芯一级</span><span>↗</span></button><button class="part-button" data-part="boosters"><span>04</span><span>助推器</span><span>↗</span></button></div></div>
+          <div class="panel-block"><p class="panel-label" id="part-en">PAYLOAD FAIRING</p><h3 class="panel-title" id="part-title" aria-live="polite">整流罩</h3><p class="panel-copy" id="part-copy">位于火箭顶端，在穿越稠密大气层时保护航天器，减小气动阻力。飞出相应大气环境后，整流罩按程序分离。</p></div>
+          <div class="panel-block"><div class="panel-specs"><div><strong id="model-height">57.0 m</strong><small>全长约</small></div><div><strong id="model-mass">869 t</strong><small>起飞质量约</small></div></div></div>
+        </aside>
+      </div>
+      <p class="exhibit-note" data-scene-only>三维模型简化了比例和细节，保留各型号的主要识别特征。可用鼠标、触控或部件列表探索。</p>
+    </section>
+
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-head reveal"><div><p class="eyebrow">02 / FLEET COMPARISON</p><h2 class="section-title">不同任务，<br>需要不同的长征。</h2></div><p>运力不是唯一指标。轨道类型、载荷尺寸、载人安全要求与发射场条件，共同决定型号选择。</p></div>
+        <div class="comparison-wrap reveal"><table class="comparison-table"><thead><tr><th>型号</th><th>全长 / m</th><th>芯级直径 / m</th><th>典型运载能力</th><th>代表任务</th></tr></thead><tbody><tr><td>长征二号F</td><td>58.34</td><td>3.35</td><td>LEO 约 8.8 t</td><td>神舟载人飞船</td></tr><tr><td>长征五号</td><td>56.97</td><td>5.00</td><td>LEO 约 25 t</td><td>天和、嫦娥、天问</td></tr><tr><td>长征七号</td><td>53.10</td><td>3.35</td><td>LEO 约 14 t</td><td>天舟货运飞船</td></tr></tbody></table></div>
+        <p class="body-copy muted" style="font-size:10px;margin-top:14px">注：表中为公开资料中的典型约值，用于型号级比较；具体任务配置与轨道会影响实际能力。</p>
+        <div class="photo-duo reveal"><figure style="margin:0"><div class="image-frame"><span class="media-label">纪实影像</span><img src="./images/long-march-5-rollout.webp" alt="长征五号遥五运载火箭垂直转运" loading="lazy"></div><figcaption class="image-caption"><span>长征五号遥五火箭转运至发射区。垂直总装、垂直测试、垂直运输保持箭体状态稳定。</span><span>CNSA / 2020</span></figcaption></figure><figure style="margin:0"><div class="image-frame"><span class="media-label">纪实影像</span><img src="./images/tianhe-launch.webp" alt="长征五号B发射天和核心舱" loading="lazy"></div><figcaption class="image-caption"><span>2021 年 4 月 29 日，长征五号B遥二火箭发射天和核心舱。</span><span>CMSE / 2021</span></figcaption></figure></div>
+      </div>
+    </section>
+
+    <section class="section section-paper">
+      <div class="container article-grid reveal"><aside class="article-aside"><p class="section-index">03 / FLIGHT SEQUENCE</p><h2>从点火到入轨，<br>一步也不能早。</h2><p>飞行时序随任务变化，此处为典型流程的概念说明。</p></aside><article class="article-content"><p>发射程序是一连串严格受控的事件。发动机达到额定工况后释放箭体，制导系统根据高度、速度与姿态持续调整；助推器、芯一级和整流罩分别在完成使命后分离。</p><div class="orbit-lines"><div class="orbit-card"><span class="orbit-no">T + 00</span><h3>点火起飞</h3><p>发动机建立推力，牵制释放机构解锁。起飞后的短暂垂直上升让箭体安全离塔。</p></div><div class="orbit-card"><span class="orbit-no">T + ASCENT</span><h3>程序转弯</h3><p>火箭按弹道设计改变俯仰，在重力与气动环境中持续加速，逐步获得水平速度。</p></div><div class="orbit-card"><span class="orbit-no">T + ORBIT</span><h3>级间接力</h3><p>耗尽的级段及时分离，后续发动机接力工作，直至载荷达到目标速度与位置。</p></div></div><div class="quote-block">分离不是结束，<br>而是下一段飞行的开始。</div><p>航天器入轨后，运载火箭的任务通常告一段落。随后，航天器依靠自身推进、测控与能源系统开始独立飞行。火箭与航天器之间的这一次“交接”，决定了整段太空任务的起点。</p><div class="source-box"><strong>资料与影像来源</strong>国家航天局「<a href="https://www.cnsa.gov.cn/n6758824/n6759008/n6759011/index.html" target="_blank" rel="noreferrer">长征系列运载火箭资料目录</a>」；中国载人航天工程办公室天和核心舱任务公开资料。页面参数为科普约值，具体以任务公告为准。</div></article></div>
+    </section>
+  </main>
+</body>
+</html>
