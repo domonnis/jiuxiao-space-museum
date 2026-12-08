@@ -1,20 +1,45 @@
 <!doctype html>
 <html lang="zh-CN">
-<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="中国航天征程：从1956年到嫦娥六号，以年代时间轴联动历史照片与工程故事。" /><meta name="theme-color" content="#f2f0e9" /><title>航天征程｜九霄</title><link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />  <script type="module" crossorigin src="./assets/history-Bcdx2AhG.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/main-BPvQwCCn.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-CuXJMhQP.css">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="description" content="中国航天征程：从1956年到嫦娥六号，以年代时间轴联动历史照片与工程故事。" /><meta name="theme-color" content="#f2f0e9" /><title>航天征程｜九霄</title><link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />  <script type="module" crossorigin src="./assets/history-Ca7po8mI.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/main-DOos4030.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-CRg0LH3u.css">
 </head>
 <body data-page="history" class="light-page">
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="九霄中国航天探索馆首页">
+      <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true"><path d="M7 29C11 14 23 6 36 7"/><path d="M10 34C18 24 26 20 36 19"/><circle cx="29.5" cy="10.5" r="2.5"/><path class="brand-star" d="M11 9v8M7 13h8"/></svg>
+      <span class="brand-name">九霄<span>中国航天探索馆</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航" hidden><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="全站导航">
+      <a href="./index.html"><span aria-hidden="true">01</span>首页</a>
+      <a href="./history.html" aria-current="page"><span aria-hidden="true">02</span>征程</a>
+      <a href="./rockets.html"><span aria-hidden="true">03</span>火箭</a>
+      <a href="./station.html"><span aria-hidden="true">04</span>天宫</a>
+      <a href="./moon.html"><span aria-hidden="true">05</span>探月</a>
+      <a href="./mars.html"><span aria-hidden="true">06</span>火星</a>
+    </nav>
+    <div class="header-meta" aria-hidden="true"><i></i> EXPLORATION NEVER ENDS</div>
+  </header>
   <main>
     <section class="subhero history-hero">
       <div class="subhero-bg"><img src="./images/yang-liwei.webp" alt="神舟五号航天员杨利伟"></div>
       <div class="subhero-content"><div class="breadcrumb"><span>九霄</span><i></i><span>01 / 航天征程</span></div><div class="subhero-title-row"><h1><small>THE JOURNEY / SINCE 1956</small>航天<br>征程</h1><div class="subhero-intro"><span class="subhero-code">EVERY STEP COUNTS</span><p>历史并非只由“第一次”组成。每一次试验、每一个岗位、每一项未被看见的技术积累，都在把下一次出发推向更远。</p></div></div><div class="hero-stats"><div class="hero-stat"><strong>1956</strong><span>中国航天事业起点</span></div><div class="hero-stat"><strong>1970</strong><span>中国第一颗人造地球卫星</span></div><div class="hero-stat"><strong>2024</strong><span>人类首次月背采样返回</span></div></div></div>
     </section>
-    <nav class="timeline-nav" aria-label="按年代筛选"><div class="timeline-decades"><button class="decade-button active" data-decade="all">全部</button><button class="decade-button" data-decade="1950">1950s</button><button class="decade-button" data-decade="1970">1970s</button><button class="decade-button" data-decade="1990">1990s</button><button class="decade-button" data-decade="2000">2000s</button><button class="decade-button" data-decade="2010">2010s</button><button class="decade-button" data-decade="2020">2020s</button></div></nav>
+    <nav class="timeline-nav" aria-label="按年代筛选" data-js-only><div class="timeline-decades"><button class="decade-button active" data-decade="all">全部</button><button class="decade-button" data-decade="1950">1950s</button><button class="decade-button" data-decade="1970">1970s</button><button class="decade-button" data-decade="1990">1990s</button><button class="decade-button" data-decade="2000">2000s</button><button class="decade-button" data-decade="2010">2010s</button><button class="decade-button" data-decade="2020">2020s</button></div></nav>
 
     <section class="section section-paper">
-      <div class="container"><div class="section-head reveal"><div><p class="eyebrow">01 / CHRONOLOGY</p><h2 class="section-title">选择一个年份，<br>走近一次出发。</h2></div><p>点击事件即可查看照片和工程故事，也可以按年代筛选。</p></div>
-        <div class="history-browser"><div class="history-list" id="history-list"></div><article class="history-detail" id="history-detail"><div class="image-frame"><span class="media-label" id="detail-media-label">馆藏资料影像</span><img id="detail-image" src="./images/dfh1.webp" alt="东方红一号卫星"></div><div class="image-caption"><span id="detail-caption">东方红一号卫星馆藏展品。</span><span id="detail-source">维基共享资源</span></div><div class="history-detail-content"><span class="detail-date" id="detail-date">1970.04.24</span><h2 id="detail-title" aria-live="polite">东方红一号升空</h2><p id="detail-copy"></p><span class="detail-tag" id="detail-tag">人造卫星</span></div></article></div>
+      <div class="container"><div class="section-head reveal"><div><p class="eyebrow">01 / CHRONOLOGY</p><h2 class="section-title">从一个年份，<br>走近一次出发。</h2></div><p data-js-only>点击事件即可查看照片和工程故事，也可以按年代筛选。</p></div>
+        <div class="history-browser"><div class="history-list" id="history-list">
+          <ol class="history-summary" aria-label="中国航天历程节选">
+            <li><time datetime="1956">1956</time>中国航天事业起步</li>
+            <li><time datetime="1970">1970</time>东方红一号升空</li>
+            <li><time datetime="2003">2003</time>神舟五号完成中国首次载人航天飞行</li>
+            <li><time datetime="2007">2007</time>嫦娥一号开启中国月球探测</li>
+            <li><time datetime="2021">2021</time>天和核心舱入轨</li>
+            <li><time datetime="2024">2024</time>嫦娥六号带回人类首份月背样品</li>
+          </ol>
+        </div><article class="history-detail" id="history-detail"><div class="image-frame"><span class="media-label" id="detail-media-label">馆藏资料影像</span><img id="detail-image" src="./images/dfh1.webp" alt="东方红一号卫星"></div><div class="image-caption"><span id="detail-caption">东方红一号卫星馆藏展品。</span><span id="detail-source">维基共享资源</span></div><div class="history-detail-content"><span class="detail-date" id="detail-date">1970.04.24</span><h2 id="detail-title" aria-live="polite">东方红一号升空</h2><p id="detail-copy">长征一号运载火箭在酒泉卫星发射中心将东方红一号送入轨道。卫星在太空播送《东方红》乐曲，任务验证了星箭研制、发射、测控与跟踪等系统能力。</p><span class="detail-tag" id="detail-tag">人造卫星</span></div></article></div>
       </div>
     </section>
 
@@ -22,4 +47,40 @@
 
     <section class="section section-paper"><div class="container article-grid reveal"><aside class="article-aside"><p class="section-index">03 / PEOPLE BEHIND MISSIONS</p><h2>飞天的人，<br>与铺路的人。</h2><p>工程故事不只属于飞行员，也属于地面每一个专业岗位。</p></aside><article class="article-content"><p>钱学森、任新民、黄纬禄、屠守锷、梁守槃等老一辈科学家与工程师，为中国火箭、导弹和航天技术奠定基础。此后，一代代研制人员把大型系统工程的方法延续到载人航天、探月与行星探测。</p><figure style="margin:35px 0 0"><div class="image-frame"><span class="media-label">纪实影像</span><img src="./images/yang-liwei.webp" alt="2003年杨利伟完成神舟五号任务后出舱" loading="lazy"></div><figcaption class="image-caption"><span>2003 年 10 月 16 日，杨利伟完成中国首次载人航天飞行后出舱。</span><span>CMSE / 2003</span></figcaption></figure><h3>从“能发射”到“长期在轨”</h3><p>早期任务更关注单项能力突破：卫星能否入轨、返回舱能否安全回收、航天员能否完成飞行。空间站时代则要求系统长期可靠运行，支持乘组轮换、物资补给、舱段维护与持续科学实验。时间尺度从几小时、几天，延伸到十年以上。</p><p>这条时间轴仍向前延伸。阅读历史的目的，不是把年份背下来，而是理解每一次突破为何发生，以及它如何成为下一次任务的基础。</p><div class="source-box"><strong>档案说明</strong>本页时间与任务事实据国家航天局、中国载人航天工程办公室公开任务资料整理。图注标明了照片实际拍摄的对象或任务，馆藏照片和其他任务的相关影像也有独立标签。</div></article></div></section>
   </main>
+  <footer class="site-footer">
+    <div class="footer-orbit" aria-hidden="true"><i></i></div>
+    <div class="footer-top">
+      <div><p class="eyebrow">JIUXIAO SPACE MUSEUM</p><h2>从大地出发，<br>向深空探索。</h2></div>
+      <a class="round-link" href="./index.html" aria-label="返回首页">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg><span>返回序章</span>
+      </a>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true"><path d="M7 29C11 14 23 6 36 7"/><path d="M10 34C18 24 26 20 36 19"/><circle cx="29.5" cy="10.5" r="2.5"/><path class="brand-star" d="M11 9v8M7 13h8"/></svg>
+        <p>九霄｜中国航天探索馆<br><span>真实影像 · 精密知识 · 亲手探索</span></p>
+      </div>
+      <div>
+        <p class="footer-label">展厅导览</p>
+        <nav class="footer-links" aria-label="页尾导览">
+          <a href="./index.html">首页</a>
+          <a href="./history.html" aria-current="page">征程</a>
+          <a href="./rockets.html">火箭</a>
+          <a href="./station.html">天宫</a>
+          <a href="./moon.html">探月</a>
+          <a href="./mars.html">火星</a>
+        </nav>
+      </div>
+      <div>
+        <p class="footer-label">资料与制作</p>
+        <p class="footer-note">展馆内容据公开航天资料整理。三维场景与轨迹为科普示意。</p>
+        <div class="project-links">
+          <a href="./index.html#material-sources">素材来源与制作</a>
+          <a href="https://github.com/domonnis/jiuxiao-space-museum">GitHub 发布仓库</a>
+          <a href="https://github.com/domonnis/jiuxiao-space-museum/commits/main/">提交记录</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>作品署名 · domonnis</span><span>九霄 · 数字航天展陈计划</span><span>1956 — BEYOND</span></div>
+  </footer>
 </body></html>

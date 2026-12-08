@@ -4,14 +4,30 @@
   <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="运载火箭专题：旋转与拆解长征系列三维模型，比较长征五号、长征二号F与长征七号的结构和任务。" />
   <meta name="theme-color" content="#071825" /><title>运载火箭｜九霄</title><link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />
-  <script type="module" crossorigin src="./assets/rockets-sJv9yohV.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/main-BPvQwCCn.js">
-  <link rel="modulepreload" crossorigin href="./assets/utils-xI7EnfAH.js">
-  <link rel="modulepreload" crossorigin href="./assets/exhibit-z7bXvEvW.js">
-  <link rel="modulepreload" crossorigin href="./assets/rocket-DV57hZy-.js">
-  <link rel="stylesheet" crossorigin href="./assets/main-CuXJMhQP.css">
+  <script type="module" crossorigin src="./assets/rockets-BWJwpyEI.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/main-DOos4030.js">
+  <link rel="modulepreload" crossorigin href="./assets/utils-B6I-BcqY.js">
+  <link rel="modulepreload" crossorigin href="./assets/exhibit-BSMD8P-2.js">
+  <link rel="modulepreload" crossorigin href="./assets/rocket-B6K0sHRt.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-CRg0LH3u.css">
 </head>
 <body data-page="rockets">
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="九霄中国航天探索馆首页">
+      <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true"><path d="M7 29C11 14 23 6 36 7"/><path d="M10 34C18 24 26 20 36 19"/><circle cx="29.5" cy="10.5" r="2.5"/><path class="brand-star" d="M11 9v8M7 13h8"/></svg>
+      <span class="brand-name">九霄<span>中国航天探索馆</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="打开导航" hidden><span></span><span></span></button>
+    <nav class="site-nav" id="site-nav" aria-label="全站导航">
+      <a href="./index.html"><span aria-hidden="true">01</span>首页</a>
+      <a href="./history.html"><span aria-hidden="true">02</span>征程</a>
+      <a href="./rockets.html" aria-current="page"><span aria-hidden="true">03</span>火箭</a>
+      <a href="./station.html"><span aria-hidden="true">04</span>天宫</a>
+      <a href="./moon.html"><span aria-hidden="true">05</span>探月</a>
+      <a href="./mars.html"><span aria-hidden="true">06</span>火星</a>
+    </nav>
+    <div class="header-meta" aria-hidden="true"><i></i> EXPLORATION NEVER ENDS</div>
+  </header>
   <main>
     <section class="subhero">
       <div class="subhero-bg"><img src="./images/rocket-rollout.webp" alt="长征五号运载火箭垂直转运"></div>
@@ -29,7 +45,7 @@
       </div>
     </section>
 
-    <section class="exhibit-shell" id="rocket-explorer" data-scene>
+    <section class="exhibit-shell is-static" id="rocket-explorer" data-scene>
       <div class="exhibit-head">
         <div class="exhibit-title"><i class="live-dot"></i>长征系列 · 交互结构展台</div>
         <div class="exhibit-tools" data-scene-only>
@@ -48,12 +64,12 @@
           <div class="viewer-loading" id="rocket-loading"><div class="loader-orbit"></div></div>
           <figure class="viewer-fallback" data-scene-fallback>
             <img src="./images/long-march-5-rollout.webp" width="1600" height="896" alt="长征五号遥五运载火箭垂直转运" loading="lazy">
-            <figcaption>图为长征五号遥五。三维模型暂不可用，仍可用列表查看各型号参数和部件说明。</figcaption>
+            <figcaption>长征五号遥五以竖直状态从总装测试厂房转运至发射区。</figcaption>
           </figure>
         </div>
         <aside class="exhibit-panel">
-          <div class="panel-block"><p class="panel-label">SELECT MODEL / 型号切换</p><div class="model-switch"><button class="ui-button active" data-model="CZ-5">长征五号</button><button class="ui-button" data-model="CZ-2F">长征二号F</button><button class="ui-button" data-model="CZ-7">长征七号</button></div></div>
-          <div class="panel-block"><p class="panel-label">SELECT COMPONENT / 部件热点</p><div class="part-list"><button class="part-button active" data-part="fairing"><span>01</span><span>整流罩 / 逃逸塔</span><span>↗</span></button><button class="part-button" data-part="core2"><span>02</span><span>芯二级</span><span>↗</span></button><button class="part-button" data-part="core1"><span>03</span><span>芯一级</span><span>↗</span></button><button class="part-button" data-part="boosters"><span>04</span><span>助推器</span><span>↗</span></button></div></div>
+          <div class="panel-block" data-js-only><p class="panel-label">SELECT MODEL / 型号切换</p><div class="model-switch"><button class="ui-button active" data-model="CZ-5">长征五号</button><button class="ui-button" data-model="CZ-2F">长征二号F</button><button class="ui-button" data-model="CZ-7">长征七号</button></div></div>
+          <div class="panel-block" data-js-only><p class="panel-label">SELECT COMPONENT / 部件热点</p><div class="part-list"><button class="part-button active" data-part="fairing"><span>01</span><span>整流罩 / 逃逸塔</span><span>↗</span></button><button class="part-button" data-part="core2"><span>02</span><span>芯二级</span><span>↗</span></button><button class="part-button" data-part="core1"><span>03</span><span>芯一级</span><span>↗</span></button><button class="part-button" data-part="boosters"><span>04</span><span>助推器</span><span>↗</span></button></div></div>
           <div class="panel-block"><p class="panel-label" id="part-en">PAYLOAD FAIRING</p><h3 class="panel-title" id="part-title" aria-live="polite">整流罩</h3><p class="panel-copy" id="part-copy">位于火箭顶端，在穿越稠密大气层时保护航天器，减小气动阻力。飞出相应大气环境后，整流罩按程序分离。</p></div>
           <div class="panel-block"><div class="panel-specs"><div><strong id="model-height">57.0 m</strong><small>全长约</small></div><div><strong id="model-mass">869 t</strong><small>起飞质量约</small></div></div></div>
         </aside>
@@ -74,5 +90,41 @@
       <div class="container article-grid reveal"><aside class="article-aside"><p class="section-index">03 / FLIGHT SEQUENCE</p><h2>从点火到入轨，<br>一步也不能早。</h2><p>飞行时序随任务变化，此处为典型流程的概念说明。</p></aside><article class="article-content"><p>发射程序是一连串严格受控的事件。发动机达到额定工况后释放箭体，制导系统根据高度、速度与姿态持续调整；助推器、芯一级和整流罩分别在完成使命后分离。</p><div class="orbit-lines"><div class="orbit-card"><span class="orbit-no">T + 00</span><h3>点火起飞</h3><p>发动机建立推力，牵制释放机构解锁。起飞后的短暂垂直上升让箭体安全离塔。</p></div><div class="orbit-card"><span class="orbit-no">T + ASCENT</span><h3>程序转弯</h3><p>火箭按弹道设计改变俯仰，在重力与气动环境中持续加速，逐步获得水平速度。</p></div><div class="orbit-card"><span class="orbit-no">T + ORBIT</span><h3>级间接力</h3><p>耗尽的级段及时分离，后续发动机接力工作，直至载荷达到目标速度与位置。</p></div></div><div class="quote-block">分离不是结束，<br>而是下一段飞行的开始。</div><p>航天器入轨后，运载火箭的任务通常告一段落。随后，航天器依靠自身推进、测控与能源系统开始独立飞行。火箭与航天器之间的这一次“交接”，决定了整段太空任务的起点。</p><div class="source-box"><strong>资料与影像来源</strong>国家航天局「<a href="https://www.cnsa.gov.cn/n6758824/n6759008/n6759011/index.html" target="_blank" rel="noreferrer">长征系列运载火箭资料目录</a>」；中国载人航天工程办公室天和核心舱任务公开资料。页面参数为科普约值，具体以任务公告为准。</div></article></div>
     </section>
   </main>
+  <footer class="site-footer">
+    <div class="footer-orbit" aria-hidden="true"><i></i></div>
+    <div class="footer-top">
+      <div><p class="eyebrow">JIUXIAO SPACE MUSEUM</p><h2>从大地出发，<br>向深空探索。</h2></div>
+      <a class="round-link" href="./index.html" aria-label="返回首页">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg><span>返回序章</span>
+      </a>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true"><path d="M7 29C11 14 23 6 36 7"/><path d="M10 34C18 24 26 20 36 19"/><circle cx="29.5" cy="10.5" r="2.5"/><path class="brand-star" d="M11 9v8M7 13h8"/></svg>
+        <p>九霄｜中国航天探索馆<br><span>真实影像 · 精密知识 · 亲手探索</span></p>
+      </div>
+      <div>
+        <p class="footer-label">展厅导览</p>
+        <nav class="footer-links" aria-label="页尾导览">
+          <a href="./index.html">首页</a>
+          <a href="./history.html">征程</a>
+          <a href="./rockets.html" aria-current="page">火箭</a>
+          <a href="./station.html">天宫</a>
+          <a href="./moon.html">探月</a>
+          <a href="./mars.html">火星</a>
+        </nav>
+      </div>
+      <div>
+        <p class="footer-label">资料与制作</p>
+        <p class="footer-note">展馆内容据公开航天资料整理。三维场景与轨迹为科普示意。</p>
+        <div class="project-links">
+          <a href="./index.html#material-sources">素材来源与制作</a>
+          <a href="https://github.com/domonnis/jiuxiao-space-museum">GitHub 发布仓库</a>
+          <a href="https://github.com/domonnis/jiuxiao-space-museum/commits/main/">提交记录</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>作品署名 · domonnis</span><span>九霄 · 数字航天展陈计划</span><span>1956 — BEYOND</span></div>
+  </footer>
 </body>
 </html>
